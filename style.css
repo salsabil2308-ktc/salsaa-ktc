@@ -1,0 +1,69 @@
+body{
+margin:0;
+font-family:Arial;
+background:white;
+}
+
+/* Sidebar */
+
+.sidebar{
+width:220px;
+height:100vh;
+background:#f4f4f4;
+position:fixed;
+padding:20px;
+text-align:center;
+}
+
+.profile{
+width:90px;
+border-radius:50%;
+margin-bottom:10px;
+}
+
+.sidebar a{
+display:block;
+margin:10px 0;
+text-decoration:none;
+color:black;
+}
+
+.copy{
+font-size:12px;
+margin-top:20px;
+}
+
+/* Content */
+
+.content{
+margin-left:260px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:100px;
+}
+
+.text h1{
+font-size:60px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:10px 20px;
+border:1px solid black;
+text-decoration:none;
+color:black;
+}
+
+.photo img{
+width:300px;
+}
+
+/* Pink pages */
+
+.pink{
+background:#ffd9ec;
+text-align:center;
+padding:100px;
+}
